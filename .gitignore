@@ -1,0 +1,51 @@
+# Node.js dependencies
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Optional npm cache directory
+.npm
+
+# dotenv environment variables
+.env
+.env.*
+
+# Debug and OS files
+.DS_Store
+Thumbs.db
+
+# Editor directories and files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Build output
+dist/
+build/
+
+# Optional lock files
+package-lock.json
+npm-shrinkwrap.json
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Misc
+coverage/
+coverage-final.json
+
+# Ignore local webstorm/IDE files
+*.iml
+
+# Optional local files
+*.log
